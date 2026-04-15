@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corazon Roto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#/home">
+          <span class="brand-mark">CR</span>
+          <span>
+            <strong>Corazon Roto</strong>
+            <small>Restaurante del desamor</small>
+          </span>
+        </a>
+        <nav class="main-nav" id="main-nav"></nav>
+        <div class="topbar-actions" id="topbar-actions"></div>
+      </header>
+
+      <main id="app"></main>
+
+      <footer class="footer">
+        <p>El amor se va, pero el buen sabor queda.</p>
+      </footer>
+    </div>
+
+    <div class="toast-stack" id="toast-stack"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
